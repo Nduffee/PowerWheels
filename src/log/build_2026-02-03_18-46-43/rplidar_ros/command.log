@@ -1,0 +1,2 @@
+Invoking command in '/home/group4/ros2_ws/src/build/rplidar_ros': /usr/bin/cmake /home/group4/ros2_ws/src/rplidar_ros -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/group4/ros2_ws/src/install/rplidar_ros
+Invoked command in '/home/group4/ros2_ws/src/build/rplidar_ros' returned '1': /usr/bin/cmake /home/group4/ros2_ws/src/rplidar_ros -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/group4/ros2_ws/src/install/rplidar_ros

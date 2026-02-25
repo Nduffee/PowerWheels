@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: gps_node
+Version: 0.0.0
+Summary: gps node publishing to /gps_topic
+Maintainer: group4
+Maintainer-email: group4@todo.todo
+License: MIT
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary
