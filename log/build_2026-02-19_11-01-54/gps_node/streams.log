@@ -1,0 +1,35 @@
+[1.533s] Invoking command in '/home/group4/ros2_ws/src/gps_node': PYTHONPATH=/home/group4/ros2_ws/build/gps_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group4/ros2_ws/install/gps_node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gps_node build --build-base /home/group4/ros2_ws/build/gps_node/build install --record /home/group4/ros2_ws/build/gps_node/install.log --single-version-externally-managed install_data
+[1.826s] /home/group4/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.826s]   warnings.warn(msg)
+[1.996s] running egg_info
+[2.023s] creating ../../build/gps_node/gps_node.egg-info
+[2.023s] writing ../../build/gps_node/gps_node.egg-info/PKG-INFO
+[2.024s] writing dependency_links to ../../build/gps_node/gps_node.egg-info/dependency_links.txt
+[2.024s] writing entry points to ../../build/gps_node/gps_node.egg-info/entry_points.txt
+[2.025s] writing requirements to ../../build/gps_node/gps_node.egg-info/requires.txt
+[2.025s] writing top-level names to ../../build/gps_node/gps_node.egg-info/top_level.txt
+[2.025s] writing manifest file '../../build/gps_node/gps_node.egg-info/SOURCES.txt'
+[2.084s] reading manifest file '../../build/gps_node/gps_node.egg-info/SOURCES.txt'
+[2.086s] writing manifest file '../../build/gps_node/gps_node.egg-info/SOURCES.txt'
+[2.086s] running build
+[2.086s] running build_py
+[2.086s] creating /home/group4/ros2_ws/build/gps_node/build/lib/gps_node
+[2.087s] copying gps_node/__init__.py -> /home/group4/ros2_ws/build/gps_node/build/lib/gps_node
+[2.087s] copying gps_node/gps_node.py -> /home/group4/ros2_ws/build/gps_node/build/lib/gps_node
+[2.088s] running install
+[2.095s] running install_lib
+[2.124s] creating /home/group4/ros2_ws/install/gps_node/lib/python3.10/site-packages/gps_node
+[2.124s] copying /home/group4/ros2_ws/build/gps_node/build/lib/gps_node/__init__.py -> /home/group4/ros2_ws/install/gps_node/lib/python3.10/site-packages/gps_node
+[2.124s] copying /home/group4/ros2_ws/build/gps_node/build/lib/gps_node/gps_node.py -> /home/group4/ros2_ws/install/gps_node/lib/python3.10/site-packages/gps_node
+[2.125s] byte-compiling /home/group4/ros2_ws/install/gps_node/lib/python3.10/site-packages/gps_node/__init__.py to __init__.cpython-310.pyc
+[2.126s] byte-compiling /home/group4/ros2_ws/install/gps_node/lib/python3.10/site-packages/gps_node/gps_node.py to gps_node.cpython-310.pyc
+[2.127s] running install_data
+[2.128s] creating /home/group4/ros2_ws/install/gps_node/share/ament_index/resource_index/packages
+[2.128s] copying resource/gps_node -> /home/group4/ros2_ws/install/gps_node/share/ament_index/resource_index/packages
+[2.129s] copying package.xml -> /home/group4/ros2_ws/install/gps_node/share/gps_node
+[2.129s] running install_egg_info
+[2.160s] Copying ../../build/gps_node/gps_node.egg-info to /home/group4/ros2_ws/install/gps_node/lib/python3.10/site-packages/gps_node-0.0.0-py3.10.egg-info
+[2.162s] running install_scripts
+[2.222s] Installing gps_node script to /home/group4/ros2_ws/install/gps_node/lib/gps_node
+[2.222s] writing list of installed files to '/home/group4/ros2_ws/build/gps_node/install.log'
+[2.286s] Invoked command in '/home/group4/ros2_ws/src/gps_node' returned '0': PYTHONPATH=/home/group4/ros2_ws/build/gps_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group4/ros2_ws/install/gps_node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gps_node build --build-base /home/group4/ros2_ws/build/gps_node/build install --record /home/group4/ros2_ws/build/gps_node/install.log --single-version-externally-managed install_data

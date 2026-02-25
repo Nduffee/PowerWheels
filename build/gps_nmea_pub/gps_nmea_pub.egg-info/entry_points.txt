@@ -1,0 +1,3 @@
+[console_scripts]
+at_gpsinfo_node = gps_nmea_pub.at_gpsinfo_node:main
+nmea_navsat_node = gps_nmea_pub.nmea_navsat_node:main

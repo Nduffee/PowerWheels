@@ -1,0 +1,30 @@
+[1.209s] Invoking command in '/home/group4/ros2_ws/src/gps_nmea_pub': PYTHONPATH=/home/group4/ros2_ws/build/gps_nmea_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group4/ros2_ws/install/gps_nmea_pub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gps_nmea_pub build --build-base /home/group4/ros2_ws/build/gps_nmea_pub/build install --record /home/group4/ros2_ws/build/gps_nmea_pub/install.log --single-version-externally-managed install_data
+[1.662s] running egg_info
+[1.689s] writing ../../build/gps_nmea_pub/gps_nmea_pub.egg-info/PKG-INFO
+[1.690s] writing dependency_links to ../../build/gps_nmea_pub/gps_nmea_pub.egg-info/dependency_links.txt
+[1.690s] writing entry points to ../../build/gps_nmea_pub/gps_nmea_pub.egg-info/entry_points.txt
+[1.690s] writing requirements to ../../build/gps_nmea_pub/gps_nmea_pub.egg-info/requires.txt
+[1.691s] writing top-level names to ../../build/gps_nmea_pub/gps_nmea_pub.egg-info/top_level.txt
+[1.749s] reading manifest file '../../build/gps_nmea_pub/gps_nmea_pub.egg-info/SOURCES.txt'
+[1.751s] writing manifest file '../../build/gps_nmea_pub/gps_nmea_pub.egg-info/SOURCES.txt'
+[1.752s] running build
+[1.752s] running build_py
+[1.752s] copying gps_nmea_pub/__init__.py -> /home/group4/ros2_ws/build/gps_nmea_pub/build/lib/gps_nmea_pub
+[1.753s] copying gps_nmea_pub/at_gpsinfo_node.py -> /home/group4/ros2_ws/build/gps_nmea_pub/build/lib/gps_nmea_pub
+[1.753s] copying gps_nmea_pub/nmea_navsat_node.py -> /home/group4/ros2_ws/build/gps_nmea_pub/build/lib/gps_nmea_pub
+[1.754s] running install
+[1.761s] running install_lib
+[1.790s] copying /home/group4/ros2_ws/build/gps_nmea_pub/build/lib/gps_nmea_pub/at_gpsinfo_node.py -> /home/group4/ros2_ws/install/gps_nmea_pub/lib/python3.10/site-packages/gps_nmea_pub
+[1.791s] byte-compiling /home/group4/ros2_ws/install/gps_nmea_pub/lib/python3.10/site-packages/gps_nmea_pub/at_gpsinfo_node.py to at_gpsinfo_node.cpython-310.pyc
+[1.793s] running install_data
+[1.794s] copying resource/gps_nmea_pub -> /home/group4/ros2_ws/install/gps_nmea_pub/share/ament_index/resource_index/packages
+[1.794s] copying package.xml -> /home/group4/ros2_ws/install/gps_nmea_pub/share/gps_nmea_pub
+[1.794s] copying launch/nmea_fix.launch.py -> /home/group4/ros2_ws/install/gps_nmea_pub/share/gps_nmea_pub/launch
+[1.795s] running install_egg_info
+[1.825s] removing '/home/group4/ros2_ws/install/gps_nmea_pub/lib/python3.10/site-packages/gps_nmea_pub-0.0.0-py3.10.egg-info' (and everything under it)
+[1.825s] Copying ../../build/gps_nmea_pub/gps_nmea_pub.egg-info to /home/group4/ros2_ws/install/gps_nmea_pub/lib/python3.10/site-packages/gps_nmea_pub-0.0.0-py3.10.egg-info
+[1.827s] running install_scripts
+[1.887s] Installing at_gpsinfo_node script to /home/group4/ros2_ws/install/gps_nmea_pub/lib/gps_nmea_pub
+[1.887s] Installing nmea_navsat_node script to /home/group4/ros2_ws/install/gps_nmea_pub/lib/gps_nmea_pub
+[1.888s] writing list of installed files to '/home/group4/ros2_ws/build/gps_nmea_pub/install.log'
+[1.950s] Invoked command in '/home/group4/ros2_ws/src/gps_nmea_pub' returned '0': PYTHONPATH=/home/group4/ros2_ws/build/gps_nmea_pub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group4/ros2_ws/install/gps_nmea_pub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gps_nmea_pub build --build-base /home/group4/ros2_ws/build/gps_nmea_pub/build install --record /home/group4/ros2_ws/build/gps_nmea_pub/install.log --single-version-externally-managed install_data

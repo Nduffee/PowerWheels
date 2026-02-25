@@ -1,0 +1,28 @@
+running egg_info
+writing ../../build/gps_nmea_pub/gps_nmea_pub.egg-info/PKG-INFO
+writing dependency_links to ../../build/gps_nmea_pub/gps_nmea_pub.egg-info/dependency_links.txt
+writing entry points to ../../build/gps_nmea_pub/gps_nmea_pub.egg-info/entry_points.txt
+writing requirements to ../../build/gps_nmea_pub/gps_nmea_pub.egg-info/requires.txt
+writing top-level names to ../../build/gps_nmea_pub/gps_nmea_pub.egg-info/top_level.txt
+reading manifest file '../../build/gps_nmea_pub/gps_nmea_pub.egg-info/SOURCES.txt'
+writing manifest file '../../build/gps_nmea_pub/gps_nmea_pub.egg-info/SOURCES.txt'
+running build
+running build_py
+copying gps_nmea_pub/__init__.py -> /home/group4/ros2_ws/build/gps_nmea_pub/build/lib/gps_nmea_pub
+copying gps_nmea_pub/at_gpsinfo_node.py -> /home/group4/ros2_ws/build/gps_nmea_pub/build/lib/gps_nmea_pub
+copying gps_nmea_pub/nmea_navsat_node.py -> /home/group4/ros2_ws/build/gps_nmea_pub/build/lib/gps_nmea_pub
+running install
+running install_lib
+copying /home/group4/ros2_ws/build/gps_nmea_pub/build/lib/gps_nmea_pub/at_gpsinfo_node.py -> /home/group4/ros2_ws/install/gps_nmea_pub/lib/python3.10/site-packages/gps_nmea_pub
+byte-compiling /home/group4/ros2_ws/install/gps_nmea_pub/lib/python3.10/site-packages/gps_nmea_pub/at_gpsinfo_node.py to at_gpsinfo_node.cpython-310.pyc
+running install_data
+copying resource/gps_nmea_pub -> /home/group4/ros2_ws/install/gps_nmea_pub/share/ament_index/resource_index/packages
+copying package.xml -> /home/group4/ros2_ws/install/gps_nmea_pub/share/gps_nmea_pub
+copying launch/nmea_fix.launch.py -> /home/group4/ros2_ws/install/gps_nmea_pub/share/gps_nmea_pub/launch
+running install_egg_info
+removing '/home/group4/ros2_ws/install/gps_nmea_pub/lib/python3.10/site-packages/gps_nmea_pub-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/gps_nmea_pub/gps_nmea_pub.egg-info to /home/group4/ros2_ws/install/gps_nmea_pub/lib/python3.10/site-packages/gps_nmea_pub-0.0.0-py3.10.egg-info
+running install_scripts
+Installing at_gpsinfo_node script to /home/group4/ros2_ws/install/gps_nmea_pub/lib/gps_nmea_pub
+Installing nmea_navsat_node script to /home/group4/ros2_ws/install/gps_nmea_pub/lib/gps_nmea_pub
+writing list of installed files to '/home/group4/ros2_ws/build/gps_nmea_pub/install.log'
